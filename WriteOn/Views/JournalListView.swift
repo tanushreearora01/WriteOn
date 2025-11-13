@@ -10,4 +10,11 @@ import SwiftData
 
 struct JournalListView: View {
     
+    var body: some View {
+        
+    }
+}
+
+#Preview {
+    JournalListView()
 }
